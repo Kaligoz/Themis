@@ -22,14 +22,14 @@ export default async function Home() {
   return (
     <main className="bg-[rgd(var(--background))]" id="main-dashboard-data">
       <DashboardLayout>
-        <div className="flex md:flex-row flex-col w-full md:gap-4">
+        <div className="flex flex-col md:flex-row w-full gap-4">
           <div className="flex-1 min-w-0">
             <IncomeDataCards data={data} baseCurrency={data.userBaseCurrency} rates={rates}/>
-            <div className="m-4">
+            <div className="mx-4 md:mx-0 xl:mx-4">
               <DualChartDashboard data={data} baseCurrency={data.userBaseCurrency} rates={rates}/>
             </div>
           </div>
-          <div className="w-fit">
+          <div className="w-full max-w-2xl mx-auto md:px-0 px-4">
             <DualTableDashboard data={data} baseCurrency={data.userBaseCurrency} rates={rates}/>
           </div>
         </div>

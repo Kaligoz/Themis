@@ -36,7 +36,7 @@ export function TableDebts({data, selector, baseCurrency, rates}: TableDebtsProp
 
     return (
     <>
-    <Card className="bg-[rgb(var(--background))] border-none shadow-[2px_0px_5px_0px_rgba(0,_0,_0,_0.2)] m-4 w-[400px] h-[400px]">
+    <Card className="flex flex-col shadow-[2px_0px_5px_0px_rgba(0,_0,_0,_0.2)] border-none bg-[rgb(var(--background))]">
         <CardHeader className="flex flex-row items-center justify-between">
             <CardTitle className="text-base md:text-xl">{t("debtsTable")}</CardTitle>
 

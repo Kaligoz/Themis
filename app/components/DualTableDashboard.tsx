@@ -64,7 +64,7 @@ export default function DualTableDashboard({data, rates, baseCurrency}: DualTabl
     }
 
     return(
-        <div className="flex flex-col">
+        <div className="flex flex-col gap-4 w-full min-w-0 mt-0 md:mt-4">
             {renderTable(slot1, 1)}
             {renderTable(slot2, 2)}
         </div>
